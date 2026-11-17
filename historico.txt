@@ -390,3 +390,7 @@
 2026-11-11 01:23:24 - 500TX - 3Cheers Classic - 亮光星空銀 mudou de None para disponivel
 2026-11-13 06:51:59 - VAN Ⅲ 汎-亞光冰島銀 mudou de disponivel para soldout
 2026-11-16 08:32:34 - VAN Ⅳ 汎 - 亮光淺褐綠 mudou de disponivel para soldout
+2026-11-17 10:47:22 - 500TX - 4WARD Classic - Glossy Milk Tea mudou de None para disponivel
+2026-11-17 10:47:23 - DEREKⅢ、VANⅢ、ROYⅢ、WARD專用內襯組 mudou de disponivel para soldout
+2026-11-17 10:47:24 - DEREKⅢ、VANⅢ、ROYⅢ、WARD專用頭襯 mudou de disponivel para soldout
+2026-11-17 10:47:25 - DEREKⅢ、VANⅢ、ROYⅢ、WARD專用耳襯 mudou de disponivel para soldout

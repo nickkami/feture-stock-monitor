@@ -397,3 +397,4 @@
 2026-11-20 12:43:05 - VAN Ⅳ 汎 - 亮光復古紅 mudou de disponivel para soldout
 2026-11-22 17:11:52 - DEREK Ⅳ 德瑞克 - 亞光玄武灰 mudou de disponivel para soldout
 2026-11-22 17:11:53 - DEREK Ⅳ 德瑞克 - 亮光暗夜藍 mudou de disponivel para soldout
+2026-11-25 03:30:21 - 500TX - 4WARD Classic - 亮光淺奶茶 mudou de None para disponivel
